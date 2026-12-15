@@ -13,10 +13,8 @@ on:
     branches: [main]
   workflow_dispatch:
     inputs: {topic: {description: "optional brief — empty = continue the series", required: false}}
-  # OpsHub triggers this studio with a repository_dispatch instead of a cron.
-  # client_payload: {topic, new_series, max_episodes, reason}
-  repository_dispatch:
-    types: [opshub.produce, opshub.run]
+  # OpsHub dispatches to phase3-production.yml. This legacy fictional
+  # generator is manual-only and stays off unless LEGACY_PRODUCTION_ENABLED=true.
 permissions:
   contents: write
 concurrency: {group: produce, cancel-in-progress: false}
@@ -33,8 +31,8 @@ jobs:
         run: python -m py_compile pipeline.py hub.py job_report.py free_video.py quota.py tests/test_quota.py tests/test_hub_security.py && python -m unittest discover -s tests -v
 
   produce:
-    # GLOBAL SAFETY HOLD: enable only after compliance and API setup.
-    if: github.event_name != 'pull_request' && vars.PRODUCTION_ENABLED == 'true'
+    # Legacy fictional generator: manual-only, disabled unless explicitly enabled.
+    if: github.event_name == 'workflow_dispatch' && vars.LEGACY_PRODUCTION_ENABLED == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     env:
