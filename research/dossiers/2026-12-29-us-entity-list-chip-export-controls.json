@@ -1,0 +1,71 @@
+{
+  "topic": "US adds 47 entities to chip export blacklist",
+  "editorial_angle": "Explain what an Entity List addition actually does: the Bureau of Industry and Security added 47 entities across 12 destinations, effective 18 December 2026. Listed entities generally need a US license for items subject to US export rules, and BIS reviews many applications under a presumption of denial. Keep the difference between an administrative export-control listing and a court finding of wrongdoing explicit.",
+  "discovery_timestamp": "2026-12-29T09:00:00+00:00",
+  "sources": [
+    {
+      "id": "src1",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list",
+      "publisher": "Federal Register",
+      "published_at": "2026-12-22",
+      "type": "official_document",
+      "title": "Additions and Revisions to the Entity List"
+    },
+    {
+      "id": "src2",
+      "url": "https://www.axios.com/2026/12/18/commerce-department-entity-list-nvidia-howard-lutnick",
+      "publisher": "Axios",
+      "published_at": "2026-12-18",
+      "type": "news",
+      "title": "Commerce Department adds dozens of foreign companies to blacklist"
+    },
+    {
+      "id": "src3",
+      "url": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary",
+      "publisher": "Al Jazeera",
+      "published_at": "2026-12-18",
+      "type": "news",
+      "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary"
+    },
+    {
+      "id": "src4",
+      "url": "https://asia.nikkei.com/economy/trade-war/us-adds-3-japan-based-companies-to-trade-blacklist-to-prevent-chip-access",
+      "publisher": "Nikkei Asia",
+      "published_at": "2026-12-19",
+      "type": "news",
+      "title": "US adds 3 Japan-based companies to trade blacklist to prevent chip access"
+    },
+    {
+      "id": "src5",
+      "url": "https://www.straitstimes.com/asia/us-chip-blacklist-widens-to-second-tier-firms-testing-asias-data-centre-hubs",
+      "publisher": "The Straits Times",
+      "published_at": "2026-12-23",
+      "type": "news",
+      "title": "US chip blacklist widens to second-tier firms, testing Asia's data centre hubs"
+    }
+  ],
+  "claims": [
+    {
+      "text": "The US Bureau of Industry and Security added 47 entities across 12 destinations to the Entity List, with the rule effective 18 December 2026 and published in the Federal Register on 22 December 2026.",
+      "status": "confirmed",
+      "sources": ["src1", "src2"]
+    },
+    {
+      "text": "Entities added to the Entity List generally require a US license for items subject to US export rules, and applications are reviewed under a presumption of denial.",
+      "status": "confirmed",
+      "sources": ["src1", "src3"]
+    },
+    {
+      "text": "News reports identify advanced-chip and compute diversion as a major focus of the action, and Nikkei Asia reports that three Japan-based companies were added.",
+      "status": "confirmed",
+      "sources": ["src2", "src4"]
+    },
+    {
+      "text": "The listing is an administrative export-control measure, not a court finding that each listed party committed wrongdoing; some named companies denied the allegations or said they were investigating.",
+      "status": "analysis",
+      "sources": ["src1", "src5"]
+    }
+  ],
+  "counter_evidence": "The Entity List action is administrative and does not by itself prove the underlying allegations against each listed party. The Straits Times reports that Accton denied being an alias, subsidiary or affiliate of a blacklisted firm, Ubitus said it was investigating, and a former employee denied allegations linked to a server-resale case. The rule also cites grounds beyond chip diversion, including risks involving Pakistani military programs and alleged aircraft-parts transshipment to Russia.",
+  "synthetic": false
+}
