@@ -15,7 +15,7 @@ VOICE = "en-US-ChristopherNeural"
 FPS = 30
 FONT = os.environ.get("FONT", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf")
 GROQ = "https://api.groq.com/openai/v1/chat/completions"
-GROQ_UA = "faceless-studio/1.0"
+GROQ_UA = "trendscope-studio/1.0"
 GROQ_MODELS = ["openai/gpt-oss-120b", "openai/gpt-oss-20b", "qwen/qwen3.8-27b"]
 MAX_EPISODES = 8
 
@@ -279,7 +279,7 @@ def gen_image(prompt, out):
         for attempt in range(1, 4):
             try:
                 print(f"[img] {name} attempt {attempt}/3")
-                if not reserve_image("faceless-studio", f"{out}:{name}:{attempt}"):
+                if not reserve_image("trendscope-studio", f"{out}:{name}:{attempt}"):
                     if _pollinations_image(prompt, out):
                         return
                     raise DailyLimitError("quota reservation denied and fallback failed")

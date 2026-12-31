@@ -1,4 +1,4 @@
-# faceless-studio
+# TrendScope Studio (trendscope-studio)
 ## OpsHub
 
 One shared module, `hub.py`, feeds and is triggered by OpsHub in every studio.
