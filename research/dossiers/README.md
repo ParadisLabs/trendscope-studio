@@ -14,6 +14,8 @@ Required top-level fields:
 
 Every source must be no more than 14 days old. Each claim needs two independent sources. Do not invent URLs, publication dates, quotations or statistics. Record uncertainty and counter-evidence in the dossier.
 
+When a dossier's sources age past 14 days it is no longer an active live-production input; move it to `research/archive/dossiers/` instead of editing dates or sources.
+
 Firecrawl MCP is the recommended public-source discovery and extraction tool. A dossier is evidence input, not a licence to reuse the source's text, images or video. The generated script must preserve source IDs on every factual scene.
 
 Synthetic CI runs do not read dossiers and are visibly watermarked. They are never publishable.
